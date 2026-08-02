@@ -1,7 +1,7 @@
 # 🐱 Cat vs Dog 1986 🐶
 ### An Open-Source Space Invader–Style Arcade Game — Cat & Dog Theme, Original Artwork
 
-**Play it free:** [game.siamesecatcafe.com](https://game.siamesecatcafe.com/)
+**Play it free:** [creative.siamesecat.cafe/game/cat-vs-dog/](https://creative.siamesecat.cafe/game/cat-vs-dog/)
 
 One jetpack Siamese cat. An invasion of mutant alien dogs. A retro 1986 arcade shooter, reborn for the browser — built with love (and a lot of pixel art) by [Siamese Cat Café](https://siamesecat.cafe), Bangkok.
 

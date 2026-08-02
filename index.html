@@ -6,25 +6,18 @@
 <meta name="theme-color" content="#07050f">
 <title>Siamese Cat vs Dog 1986 — free retro arcade game by Siamese Cat Café Bangkok</title>
 <meta name="description" content="A retro cat-vs-alien-dog arcade shooter from the Siamese Cat Café, Bangkok. Jetpack cat. Mutant alien dogs. Conquer Wonderland. Play free in your browser.">
-<link rel="canonical" href="https://game.siamesecatcafe.com/">
+<link rel="canonical" href="https://creative.siamesecat.cafe/game/cat-vs-dog/">
+<link rel="alternate" hreflang="en" href="https://creative.siamesecat.cafe/game/cat-vs-dog/en/">
+<link rel="alternate" hreflang="th" href="https://creative.siamesecat.cafe/game/cat-vs-dog/th/">
+<link rel="alternate" hreflang="x-default" href="https://creative.siamesecat.cafe/game/cat-vs-dog/">
 <link rel="icon" type="image/png" href="assets/img/cafe_badge.png">
 <!-- social share card -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Siamese Cat vs Dog 1986 🐱">
 <meta property="og:description" content="One jetpack Siamese cat vs the mutant alien dog invasion. Free retro arcade game by Siamese Cat Café, Bangkok — can you conquer Wonderland?">
-<meta property="og:url" content="https://game.siamesecatcafe.com/">
-<meta property="og:image" content="https://game.siamesecatcafe.com/assets/img/logo.png">
+<meta property="og:url" content="https://creative.siamesecat.cafe/game/cat-vs-dog/">
+<meta property="og:image" content="https://creative.siamesecat.cafe/game/cat-vs-dog/assets/img/logo.png">
 <meta name="twitter:card" content="summary_large_image">
-<script>
-(function () {
-  var desktopDomain = "https://siamesecatcafe.com";
-  var isMobile = /Android|iPhone|iPad|iPod|Opera Mini|IEMobile|Mobile/i.test(navigator.userAgent);
-
-  if (!isMobile) {
-    window.location.replace(desktopDomain + window.location.pathname + window.location.search);
-  }
-})();
-</script>
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
   html,body { height:100%; }
@@ -197,7 +190,7 @@
     <span class="pew" style="margin-left:-10px; bottom:38%"></span>
     <span class="pew p2" style="margin-left:8px; bottom:38%"></span>
     <p class="sub a d3" data-i18n="tagline">A retro cat-vs-alien-dog arcade shooter<br>from the Siamese Cat Café, Bangkok</p>
-    <p class="a pop d4" style="margin:24px 0 0"><a class="playbtn gamelink" href="/en/" data-i18n="play">▶ PLAY NOW</a></p>
+    <p class="a pop d4" style="margin:24px 0 0"><a class="playbtn gamelink" href="en/" data-i18n="play">▶ PLAY NOW</a></p>
     <div class="hint" data-i18n="hint1">▲ SWIPE UP — ENTER THE STORY ▲</div>
   </div>
 
@@ -277,7 +270,7 @@
 
   <div class="scene" id="s8">
     <img class="px a pop d1" src="assets/img/sprites/cat/attack.png" width="90" style="margin-bottom:22px" alt="" loading="lazy">
-    <p><a class="playbtn bigplay a gamelink" href="/en/" data-i18n="play2">▶ PLAY NOW — FREE</a></p>
+    <p><a class="playbtn bigplay a gamelink" href="en/" data-i18n="play2">▶ PLAY NOW — FREE</a></p>
     <p class="qrnote a d3" data-i18n="qr">Playing at the café?<br>Scan the QR on your table and beat the CAFÉ BEST.</p>
   </div>
 
@@ -286,7 +279,7 @@
 <script>
 (function(){
   /* ---------- config: where the game lives ---------- */
-  var GAME_URL = { en:'/en/', th:'/th/' };
+  var GAME_URL = { en:'en/', th:'th/' };
 
   /* ---------- i18n ---------- */
   var TH = {
@@ -334,7 +327,7 @@
   if (lang==='th') setLang('th');
 
   /* ---------- bgm: the game's stage theme (mix baked into the file - iOS ignores element volume) ---------- */
-  var bgm = new Audio('https://siamesecatcafe.com/wp-content/uploads/2026/06/soundtrack.mp3'); bgm.loop = true; bgm.preload = 'none';
+  var bgm = new Audio('assets/audio/default.mp3'); bgm.loop = true; bgm.preload = 'none';
   window.addEventListener('load', function(){ bgm.preload = 'auto'; try{ bgm.load(); }catch(e){} });   // fetch after the page is up, never blocking first paint
   var bgmBtn = document.getElementById('bgm');
   var bgmOn = true;   // intent; set false only by an explicit mute tap
